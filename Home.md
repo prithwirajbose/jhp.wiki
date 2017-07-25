@@ -1,0 +1,2 @@
+Welcome to the jhp wiki!
+Java Hosting Panel is a simple lightweight Tomcat Hosting Control panel made with Java. The Project is being developed by [JujuApps](http://jujuapps.com). However, anyone is free to contribute.
